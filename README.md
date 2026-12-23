@@ -30,5 +30,5 @@ Dos bandos juegan una partida en línea, con turnos, límite de tiempo, captura 
 
 ## Relacionados
 
-- Versión en Unity 6: rama `Gymkana-Ajedres` de `Epic-Repository` (privado).
+- Versión en Unity 6: rama [`Gymkana-Ajedres`](https://github.com/Epic-Wonder-Lab/Epic-Repository/tree/Gymkana-Ajedres) de [Epic-Repository](https://github.com/Epic-Wonder-Lab/Epic-Repository) (privado).
 - Más juegos: [Epic-Parchis](https://github.com/Epic-Wonder-Lab/Epic-Parchis) y [Epic-Futbol](https://github.com/Epic-Wonder-Lab/Epic-Futbol).
